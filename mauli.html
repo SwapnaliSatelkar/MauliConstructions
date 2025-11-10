@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mauli Construction - Engineering Excellence</title>
+    <!-- Load Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Slate 50 */
+        }
+        .section-heading {
+            border-bottom: 3px solid #f97316; /* Orange 600 */
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation --><header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center py-4">
+            <a href="#home" class="flex items-center space-x-3">
+                <!-- LOGO UPDATED WITH UPLOADED IMAGE --><img src="C:\Users\swapnali.satelkar\Desktop\Media (1).jpeg" onerror="this.src='https://placehold.co/60x60/f97316/ffffff?text=LOGO';" alt="Mauli Construction Logo" class="h-10 w-10">
+                <span class="text-2xl font-bold text-blue-900 tracking-wider">MAULI <span class="text-orange-600">CONSTRUCTION</span></span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-lg font-medium">
+                <a href="#services" class="hover:text-orange-600 transition duration-300">Services</a>
+                <a href="#portfolio" class="hover:text-orange-600 transition duration-300">Portfolio</a>
+                <a href="#about" class="hover:text-orange-600 transition duration-300">About Us</a>
+                <a href="#contact" class="px-4 py-2 bg-blue-700 text-white rounded-lg hover:bg-orange-600 transition duration-300 shadow-lg">Get a Quote</a>
+            </div>
+            <!-- Mobile Menu Button (Hamburger) --><button id="mobile-menu-button" class="md:hidden text-gray-700 focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu (Hidden by default) --><div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-4 space-y-2 bg-gray-50 border-t border-gray-200">
+            <a href="#services" class="block py-2 text-lg hover:bg-gray-200 rounded-lg transition duration-300">Services</a>
+            <a href="#portfolio" class="block py-2 text-lg hover:bg-gray-200 rounded-lg transition duration-300">Portfolio</a>
+            <a href="#about" class="block py-2 text-lg hover:bg-gray-200 rounded-lg transition duration-300">About Us</a>
+            <a href="#contact" class="block py-2 text-center text-white bg-blue-700 rounded-lg hover:bg-orange-600 transition duration-300">Get a Quote</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section --><section id="home" class="relative h-[60vh] md:h-[75vh] flex items-center justify-center text-center bg-gray-900 overflow-hidden">
+            <!-- Background Image Placeholder (Modern Construction Site) --><img src="https://image.pollinations.ai/prompt/modern%20construction%20site%20with%20cranes%20and%20building%20under%20construction%20blue%20sky%20wide%20shot%20photorealistic" 
+                 onerror="this.src='https://placehold.co/1920x1080/0f172a/ffffff?text=ENGINEERING+EXCELLENCE';" 
+                 alt="Modern construction site background" class="absolute inset-0 w-full h-full object-cover opacity-30">
+            
+            <div class="relative z-10 p-6 max-w-4xl mx-auto">
+                <h1 class="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-white leading-tight mb-4 shadow-text">
+                    Building the Future, <span class="text-orange-500">Foundation by Foundation</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-200 mb-8 font-light">
+                    As a Civil Engineer, we deliver quality across Residential, Infrastructure, and Specialty Projects.
+                </p>
+                <a href="#services" class="inline-block px-8 py-3 bg-orange-600 text-white text-xl font-semibold rounded-xl hover:bg-orange-700 transition duration-300 transform hover:scale-105 shadow-xl">
+                    Explore Our Expertise
+                </a>
+            </div>
+        </section>
+
+        <!-- Services Section --><section id="services" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 section-heading mx-auto">
+                    Comprehensive Construction Services
+                </h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                    
+                    <!-- Service Card 1: Residential & Interior --><div class="bg-gray-50 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 border-t-4 border-orange-600">
+                        <div class="text-4xl text-blue-700 mb-4"><i class="fas fa-home"></i></div>
+                        <h3 class="text-xl font-semibold mb-3 text-blue-900">Residential & Interior Works</h3>
+                        <p class="text-gray-600">
+                            Complete house construction from foundation to finish, including planning, design, and high-quality interior execution.
+                        </p>
+                        <ul class="mt-3 text-sm text-gray-500 list-disc ml-5">
+                            <li>Custom House Builds</li>
+                            <li>Interior Design & Execution</li>
+                            <li>Renovations & Remodeling</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Service Card 2: Infrastructure & Government --><div class="bg-gray-50 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 border-t-4 border-orange-600">
+                        <div class="text-4xl text-blue-700 mb-4"><i class="fas fa-road"></i></div>
+                        <h3 class="text-xl font-semibold mb-3 text-blue-900">Infrastructure & Government Projects</h3>
+                        <p class="text-gray-600">
+                            Expertise in large-scale civil works, including quality construction of roads, bridges, and public utility projects.
+                        </p>
+                        <ul class="mt-3 text-sm text-gray-500 list-disc ml-5">
+                            <li>Road Construction & Maintenance</li>
+                            <li>Civil Project Management</li>
+                            <li>Tender Execution</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Service Card 3: Specialty Finishes --><div class="bg-gray-50 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 border-t-4 border-orange-600">
+                        <div class="text-4xl text-blue-700 mb-4"><i class="fas fa-spray-can"></i></div>
+                        <h3 class="text-xl font-semibold mb-3 text-blue-900">Specialty & Finishing Works</h3>
+                        <p class="text-gray-600">
+                            Focused services ensuring structure longevity and aesthetic quality, from structural supports to surface treatments.
+                        </p>
+                        <ul class="mt-3 text-sm text-gray-500 list-disc ml-5">
+                            <li>Waterproofing Solutions</li>
+                            <li>Centring & Formwork</li>
+                            <li>High-quality Paints & Finishes</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Card 4: Property Deals & Consultancy --><div class="bg-gray-50 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 border-t-4 border-orange-600">
+                        <div class="text-4xl text-blue-700 mb-4"><i class="fas fa-handshake"></i></div>
+                        <h3 class="text-xl font-semibold mb-3 text-blue-900">Property Deals & Consulting</h3>
+                        <p class="text-gray-600">
+                            Professional guidance on property deals, land development, and investment consultancy backed by technical expertise.
+                        </p>
+                        <ul class="mt-3 text-sm text-gray-500 list-disc ml-5">
+                            <li>Land Acquisition Guidance</li>
+                            <li>Technical Feasibility Reports</li>
+                            <li>Real Estate Investment</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Card 5: Engineering & Design --><div class="bg-gray-50 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 border-t-4 border-orange-600">
+                        <div class="text-4xl text-blue-700 mb-4"><i class="fas fa-drafting-compass"></i></div>
+                        <h3 class="text-xl font-semibold mb-3 text-blue-900">Structural Audits & Design</h3>
+                        <p class="text-gray-600">
+                            Providing robust structural analysis, design reviews, and quality control for existing and upcoming projects.
+                        </p>
+                        <ul class="mt-3 text-sm text-gray-500 list-disc ml-5">
+                            <li>Structural Drawing Review</li>
+                            <li>Vastu Compliant Design</li>
+                            <li>Material Quality Testing</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Service Card 6: General Contracting --><div class="bg-gray-50 p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-500 border-t-4 border-orange-600">
+                        <div class="text-4xl text-blue-700 mb-4"><i class="fas fa-hard-hat"></i></div>
+                        <h3 class="text-xl font-semibold mb-3 text-blue-900">Complete Turnkey Projects</h3>
+                        <p class="text-gray-600">
+                            One-stop solution for managing your entire project lifecycle, ensuring timely and budget-controlled delivery.
+                        </p>
+                        <ul class="mt-3 text-sm text-gray-500 list-disc ml-5">
+                            <li>Project Planning & Scheduling</li>
+                            <li>Labour & Resource Management</li>
+                            <li>Quality Assurance</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section --><section id="portfolio" class="py-16 md:py-24 bg-gray-100">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 section-heading mx-auto">
+                    Our Featured Projects
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- Project Card 1: Residential Home --><div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition duration-500 hover:scale-[1.02]">
+                        <img src="https://image.pollinations.ai/prompt/modern%20luxury%20villa%20exterior%20daylight%20architectural%20photography" 
+                             onerror="this.src='https://placehold.co/600x400/374151/ffffff?text=Luxury+Home';"
+                             alt="Luxury Residential Project" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-blue-900 mb-2">Modern Residential Villa</h3>
+                            <p class="text-sm text-gray-500 mb-3">Project Type: Turnkey House Construction</p>
+                            <p class="text-gray-700 text-base">
+                                A successful 3-BHK luxury residential project, delivered on time with advanced interior finishes and waterproofing.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2: Government Road Project --><div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition duration-500 hover:scale-[1.02]">
+                        <img src="https://image.pollinations.ai/prompt/rural%20road%20construction%20in%20India%20with%20workers%20and%20machinery%20sunlight%20wide%20shot" 
+                             onerror="this.src='https://placehold.co/600x400/374151/ffffff?text=Rural+Road';"
+                             alt="Rural Road Project" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-blue-900 mb-2">Rural Connectivity Road Project</h3>
+                            <p class="text-sm text-gray-500 mb-3">Project Type: Government Infrastructure (Roads)</p>
+                            <p class="text-gray-700 text-base">
+                                Construction of 5km of all-weather road under a state government initiative, focusing on durability and quality control.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3: Commercial Office Interior --><div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition duration-500 hover:scale-[1.02]">
+                        <img src="https://image.pollinations.ai/prompt/modern%20corporate%20office%20interior%20design%20with%20glass%20partitions%20and%20open%20plan%20desks" 
+                             onerror="this.src='https://placehold.co/600x400/374151/ffffff?text=Office+Interior';"
+                             alt="Commercial Office Interior" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-blue-900 mb-2">Corporate Office Interiors</h3>
+                            <p class="text-sm text-gray-500 mb-3">Project Type: Interior Design & Fit-out</p>
+                            <p class="text-gray-700 text-base">
+                                Comprehensive interior design and execution for a 2000 sq ft office, including custom paint and modern partitioning.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 4: Waterproofing & Renovation --><div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition duration-500 hover:scale-[1.02]">
+                        <img src="https://image.pollinations.ai/prompt/building%20roof%20waterproofing%20application%20with%20workers%20and%20materials%20sunny%20day" 
+                             onerror="this.src='https://placehold.co/600x400/374151/ffffff?text=Waterproofing';"
+                             alt="Waterproofing project" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-blue-900 mb-2">Advanced Waterproofing Solutions</h3>
+                            <p class="text-sm text-gray-500 mb-3">Project Type: Specialty Services</p>
+                            <p class="text-gray-700 text-base">
+                                Executed durable waterproofing for a multi-story residential building, ensuring long-term structural integrity.
+                            </p>
+                        </div>
+                    </div>
+
+                     <!-- Project Card 5: Bridge Construction --><div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition duration-500 hover:scale-[1.02]">
+                        <img src="https://image.pollinations.ai/prompt/bridge%20construction%20site%20concrete%20pylons%20and%20steel%20reinforcement%20wide%20shot" 
+                             onerror="this.src='https://placehold.co/600x400/374151/ffffff?text=Bridge';"
+                             alt="Bridge construction project" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-blue-900 mb-2">River Bridge Development</h3>
+                            <p class="text-sm text-gray-500 mb-3">Project Type: Large-scale Infrastructure</p>
+                            <p class="text-gray-700 text-base">
+                                Successful completion of a critical river bridge, connecting communities and enhancing regional logistics.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 6: Property Development Consultancy --><div class="bg-white rounded-xl shadow-xl overflow-hidden transform transition duration-500 hover:scale-[1.02]">
+                        <img src="https://image.pollinations.ai/prompt/architectural%20model%20of%20a%20new%20housing%20development%20with%20blueprints%20on%20a%20table" 
+                             onerror="this.src='https://placehold.co/600x400/374151/ffffff?text=Property+Consultancy';"
+                             alt="Property Consultancy project" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-blue-900 mb-2">Land Development & Consultancy</h3>
+                            <p class="text-sm text-gray-500 mb-3">Project Type: Property & Advisory</p>
+                            <p class="text-gray-700 text-base">
+                                Provided comprehensive technical and market feasibility for a new residential township, optimizing land use.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="text-center mt-12">
+                    <a href="#contact" class="inline-block px-8 py-3 text-lg border-2 border-blue-700 text-blue-700 font-semibold rounded-xl hover:bg-blue-700 hover:text-white transition duration-300">
+                        View All Projects
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us / Engineer Profile --><section id="about" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 section-heading mx-auto">
+                    Meet the Engineer
+                </h2>
+                
+                <div class="flex flex-col lg:flex-row items-center lg:space-x-12">
+                    <div class="lg:w-1/3 mb-8 lg:mb-0">
+                        <!-- ENGINEER PHOTO UPDATED WITH UPLOADED IMAGE --><img src="C:\Users\swapnali.satelkar\Desktop\Media (2).jpeg" 
+                             onerror="this.src='https://placehold.co/400x400/f97316/ffffff?text=Your+Photo';"
+                             alt="Civil Engineer Profile Photo" class="w-full max-w-xs mx-auto rounded-full shadow-2xl border-4 border-orange-600">
+                    </div>
+                    <div class="lg:w-2/3 text-center lg:text-left">
+                        <h3 class="text-3xl font-bold text-blue-900 mb-4">A Vision of Structural Integrity and Quality</h3>
+                        <p class="text-lg text-gray-600 mb-6">
+                            I am a certified Civil Engineer with a passion for transforming blueprints into reality. Our company, Mauli Construction, is founded on the core principles of structural integrity, material quality, and transparent project management.
+                        </p>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-orange-600 mt-1 mr-3 text-xl"></i>
+                                **Expertise:** Specializing in complex load-bearing structures and advanced finishing techniques like waterproofing and centering.
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-orange-600 mt-1 mr-3 text-xl"></i>
+                                **Commitment:** Delivering every project—be it a private residence or a government road—to the highest engineering standards.
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-orange-600 mt-1 mr-3 text-xl"></i>
+                                **Value:** Offering cost-effective and durable solutions, backed by technical knowledge and property market insight.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section --><section id="contact" class="py-16 md:py-24 bg-gray-900 text-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 section-heading mx-auto text-white">
+                    Start Your Project
+                </h2>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    
+                    <!-- Contact Information --><div class="space-y-6">
+                        <p class="text-gray-300 text-lg">
+                            Ready to discuss your next construction or civil engineering requirement? Contact us today for a detailed consultation.
+                        </p>
+                        
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-phone-alt text-2xl text-orange-600"></i>
+                            <span class="text-xl font-semibold">+91-98765 43210</span>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-envelope text-2xl text-orange-600"></i>
+                            <span class="text-xl font-semibold">contact@mauliconstruction.com</span>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <i class="fas fa-map-marker-alt text-2xl text-orange-600 mt-1"></i>
+                            <span class="text-xl font-semibold">123, Civil Lines, Your City, State - 123456</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form Placeholder --><div class="bg-white p-8 rounded-xl shadow-2xl">
+                        <form onsubmit="showMessageBox(event)" class="space-y-4">
+                            <div class="relative">
+                                <input type="text" id="name" required class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-600 text-gray-900" placeholder="Your Name">
+                            </div>
+                            <div class="relative">
+                                <input type="email" id="email" required class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-600 text-gray-900" placeholder="Your Email">
+                            </div>
+                            <div class="relative">
+                                <input type="tel" id="phone" required class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-600 text-gray-900" placeholder="Your Phone Number">
+                            </div>
+                            <div class="relative">
+                                <textarea id="message" rows="4" required class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-600 text-gray-900" placeholder="Tell us about your project (House build, Road, Interior, etc.)"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-3 bg-orange-600 text-white text-xl font-semibold rounded-lg hover:bg-orange-700 transition duration-300 shadow-lg">
+                                Send Inquiry
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer --><footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 Mauli Construction. All Rights Reserved. | Designed by a Civil Engineer for quality assurance.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Message Box Modal --><div id="message-box" class="fixed inset-0 bg-gray-900 bg-opacity-75 hidden items-center justify-center z-[100]">
+        <div class="bg-white p-6 rounded-lg shadow-2xl max-w-sm mx-4 transform transition-all duration-300">
+            <h3 class="text-2xl font-bold text-green-600 mb-4">Inquiry Sent!</h3>
+            <p class="text-gray-700 mb-6">
+                Thank you for reaching out to Mauli Construction. We have received your inquiry and will contact you shortly to discuss your project needs.
+            </p>
+            <button onclick="hideMessageBox()" class="w-full py-2 bg-blue-700 text-white font-semibold rounded-lg hover:bg-blue-800 transition duration-300">
+                Close
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // === Message Box Functions ===
+        function showMessageBox(event) {
+            event.preventDefault(); // Stop form submission
+            document.getElementById('message-box').classList.remove('hidden');
+            document.getElementById('message-box').classList.add('flex');
+            // Clear the form fields
+            document.getElementById('name').value = '';
+            document.getElementById('email').value = '';
+            document.getElementById('phone').value = '';
+            document.getElementById('message').value = '';
+        }
+
+        function hideMessageBox() {
+            document.getElementById('message-box').classList.add('hidden');
+            document.getElementById('message-box').classList.remove('flex');
+        }
+
+        // === Mobile Menu Toggle ===
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileLinks = document.querySelectorAll('#mobile-menu a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+    </script>
+</body>
+</html>
